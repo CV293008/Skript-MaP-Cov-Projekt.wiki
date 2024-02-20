@@ -8,4 +8,6 @@ Das Projekt ist unter [https://github.com/Fuenfgeld/DMA2024TeamA](https://github
 
 Ein **Datenmanagementplan** (DMP) wird über den gesamten Prozess erstellt und fortgeführt. Dieser dient als Rahmenplan für die Umsetzung der Forschungsfrage. Durch ihn werden die erforderlichen Vorgaben zur Erstellung des Projektes, Verarbeitung, Sicherung sowie die Veröffentlichung der verwendeten Daten verbindlich. Inhalte der Kapitel: Datenmanagement, Datenerhebung, Datenspeicherung und Datenzugriff, Datenverarbeitung, Datendokumentation und Metadaten erstellen, Publikation, Verfügbarmachung der Daten und Urheberrechte.
 
+Die Verarbeitung der Rohdaten und Analyse der Daten erfolgt in folgender Reihenfolge: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook.
+
 
