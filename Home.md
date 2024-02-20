@@ -10,4 +10,15 @@ Ein **Datenmanagementplan** (DMP) wird über den gesamten Prozess erstellt und f
 
 Die Verarbeitung der Rohdaten und Analyse der Daten erfolgt in folgender Reihenfolge: Transkription, Bereinigung, Anonymisierung. Die statistische Analyse erfolgt mit Python (Matplot.lib, pandas, numpy) und SQL in Google ColabBook.
 
+Eingesetzte Technische Hilfsmittel:
+
+Google Colab (Colaboratory):
+ist eine webbasierte Plattform mit leistungsstarken Funktionen, die die Möglichkeit bietet, gemeinsame Projekte in Python zu erstellen. Für die im Colab erstellten Notebooks wurde Google Drive als Speicherort verwendet.
+Programmiersprachen:
+Die Programmierung der Codes erfolgte in Python und die Abfragen der Dateninhalte über eine SQL basierte Datenbank. Python ist eine Programmiersprache, die im Bereich der Datenanalyse und Datenvisualisierung zum Einsatz kommt. Weiter wird Python zur Gestaltung von Websites, zur Softwareentwicklung und im Bereich des maschinellen Lernens eingesetzt.
+SQL (Structured Query Language) ist eine Programmiersprache, die für das Erstellen von relationalen Datenbanken mit anschließender Möglichkeit, die Datenbestände durch gezielte Abfragekombinationen miteinander zu kombinieren, verwendet wird.
+Über das Repository in GitHub konnten sämtliche Daten gemeinsam und gleichzeitig bearbeitet werden. GitHub ist eine Online-Plattform, die eine Versionsverwaltung der Änderungen während einer Bearbeitung von Projekten durch mehrere User ermöglicht.
+
+Darstellung von Grafiken:
+Benötigte Grafiken wurden mit Lucid.app, Miro, Mermaid erstellt.	
 
