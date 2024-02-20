@@ -6,4 +6,6 @@ Da keine Informationen bezüglich der Bevölkerungszahlen der Counties von Massa
 Des Weiteren muss definiert werden, durch welche Parameter ein schwerer COVID-Verlauf charakterisiert ist.
 Das Projekt ist unter [https://github.com/Fuenfgeld/DMA2024TeamA](https://github.com/Fuenfgeld/DMA2024TeamA) veröffentlicht.
 
+Ein **Datenmanagementplan** (DMP) wird über den gesamten Prozess erstellt und fortgeführt. Dieser dient als Rahmenplan für die Umsetzung der Forschungsfrage. Durch ihn werden die erforderlichen Vorgaben zur Erstellung des Projektes, Verarbeitung, Sicherung sowie die Veröffentlichung der verwendeten Daten verbindlich. Inhalte der Kapitel: Datenmanagement, Datenerhebung, Datenspeicherung und Datenzugriff, Datenverarbeitung, Datendokumentation und Metadaten erstellen, Publikation, Verfügbarmachung der Daten und Urheberrechte.
+
 
